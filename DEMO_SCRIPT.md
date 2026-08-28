@@ -4,6 +4,16 @@
 
 **One visual promise:** A real WebMCP call turns `Complete your CV` into `What was your last job?`, but the person still has to accept the change.
 
+## Recording gate and verification boundary
+
+- The complete natural-language WebMCP flow was successfully rehearsed before public access was enabled.
+- Record the final public demo only in a ChatGPT desktop built-in browser/session that exposes Site Tools and supports live WebMCP discovery.
+- Do not use the preview fallback as a substitute for a real WebMCP call.
+- A runtime error for `webmcp_list_tools` is a session capability blocker. It is not evidence of an ONEPATH defect and should not trigger an app or tool-contract change.
+- Keep the current production state intact until the Site Tools recording session is available.
+
+The four files in `screenshots/` are shot references for the opening, initial proposal, adaptive proposal, and final progress/Undo frame. They support edit planning but do not replace the live recording.
+
 ## 0:00–0:12 — The problem
 
 **Show:** ONEPATH opening screen.
@@ -62,9 +72,11 @@
 
 ## Recording checklist
 
-- Use the public production URL, not localhost.
+- Use the public production URL in a ChatGPT desktop built-in browser with Site Tools, not localhost.
 - Show that WebMCP tools are available before the first agent action.
+- Show at least one clearly legible live WebMCP tool call; do not use the preview fallback.
 - Do not cut around either **Accept change** interaction.
 - Keep the hero Before → Proposed comparison on-screen long enough to read.
+- Hold the final `1 of 5`, `20% complete`, and **Undo last change** frame for at least three seconds.
 - Record clean audio. Do not use third-party music or unlicensed visual assets.
 - Export and publish the finished video publicly on YouTube before submitting to Devpost.

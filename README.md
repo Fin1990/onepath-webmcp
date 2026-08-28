@@ -95,6 +95,7 @@ lib/webmcp.ts         The five WebMCP tool registrations and guardrails
 lib/*.test.ts         State-model and WebMCP contract tests
 types/webmcp.d.ts     WebMCP type declarations
 DEMO_SCRIPT.md        Under-three-minute competition demo plan
+DEVPOST_SUBMISSION.md Prepared Devpost title, copy, technical explanation, and link fields
 SUBMISSION_CHECKLIST.md  Public-release and Devpost checklist
 ```
 

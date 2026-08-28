@@ -4,13 +4,15 @@ This checklist reflects the public WebMCP Challenge rules and is for the final r
 
 **Submission deadline:** September 3, 2026 at 1:00 p.m. PDT.
 
-## Verification boundary — 2026-08-28
+## Public-production verification — passed 2026-08-28
 
-- **Previously verified:** A full natural-language WebMCP rehearsal passed before public access was enabled: live tool discovery, `get_current_state`, `propose_initial_path`, both person-only **Accept change** decisions, the direct **This feels like too much** action, `propose_step_adaptation`, `Complete your CV → What was your last job?`, one completed synthetic micro-step, `1 of 5`, `20% complete`, and **Undo last change**.
-- **Currently observed in public production:** The public URL loads without an owner login, the application reports `5 site tools ready`, and the expected persisted path/progress UI remains available.
-- **Environment blocker:** The current Codex runtime does not support the browser command `webmcp_list_tools`. This prevents a fresh public WebMCP smoke in this session, but it is an environment/session capability blocker rather than evidence of an ONEPATH defect.
-- **Required follow-up:** Run the public smoke separately in a ChatGPT desktop built-in browser/session that exposes Site Tools and supports live WebMCP discovery.
-- **Non-substitution rule:** Do not reset the current production state and do not use ONEPATH's preview fallback as evidence for the live WebMCP smoke.
+- **Judge-accessible production:** The public URL loaded without an owner login and reported `5 site tools ready`.
+- **Live Site Tools:** The agent discovered exactly five tools, called `get_current_state`, staged the initial path with `propose_initial_path`, read the real `too_much` friction signal, and independently staged the smaller path with `propose_step_adaptation`.
+- **Human authority:** The person explicitly accepted both proposals in the UI; the agent never accepted a proposal.
+- **Hero transformation:** The public UI showed `Complete your CV → What was your last job?`.
+- **Final evidence:** One safe synthetic micro-step was completed with “Event Coordinator.” Structured state and the visible UI both showed `1 of 5`, `20% complete`, and an enabled **Undo last change** control.
+- **Verification integrity:** The live WebMCP tools—not the preview fallback—produced the rehearsal evidence.
+- **Historical environment note:** An earlier Codex runtime lacked `webmcp_list_tools`; a later Site Tools-capable session completed the public rehearsal, confirming that the earlier blocker was session-specific rather than an ONEPATH defect.
 
 ## Working project
 
@@ -20,7 +22,7 @@ This checklist reflects the public WebMCP Challenge rules and is for the final r
 - [x] Initial-path proposal requires a visible person acceptance.
 - [x] Friction-driven adaptation produces `Complete your CV → What was your last job?`.
 - [x] Demo end state shows visible progress and Undo.
-- [ ] Run one fresh public/no-login WebMCP smoke in a ChatGPT desktop Site Tools session. Blocked only by the current runtime's missing `webmcp_list_tools` capability.
+- [x] Fresh public/no-login natural-language WebMCP smoke passed in a ChatGPT desktop Site Tools session.
 
 ## Public code repository
 
@@ -48,7 +50,7 @@ This checklist reflects the public WebMCP Challenge rules and is for the final r
 
 ## Final smoke-test script
 
-Run this gate only in a ChatGPT desktop built-in browser/session that exposes Site Tools. A preview fallback pass does not count as WebMCP verification.
+This gate passed on public production using a ChatGPT desktop built-in browser/session with live Site Tools. A preview fallback pass does not count as WebMCP verification.
 
 1. Open the public production URL in ChatGPT's in-app browser without an owner login.
 2. Confirm all five tools are discoverable.

@@ -56,6 +56,10 @@ The person can communicate friction with one direct interface action instead of 
 
 This challenge MVP deliberately has no backend database, login requirement, voice feature, or automatic proposal acceptance. Demo state is stored locally in the browser. The job-loss path is a scenario; the underlying state model is generic.
 
+## Public-production verification
+
+The full natural-language flow passed on the judge-accessible public site using live Site Tools. The agent discovered the five-tool contract, read production state, staged both proposals, respected both person-only acceptance decisions, responded to the real `too_much` signal, and produced `Complete your CV → What was your last job?`. After one safe synthetic micro-step, both structured state and the visible UI showed `1 of 5`, `20% complete`, and **Undo last change**.
+
 ## Links
 
 - Live app: https://onepath-webmcp.loyal-peony-5543.chatgpt.site

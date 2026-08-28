@@ -4,13 +4,15 @@
 
 **One visual promise:** A real WebMCP call turns `Complete your CV` into `What was your last job?`, but the person still has to accept the change.
 
-## Recording gate and verification boundary
+## Production rehearsal status
 
-- The complete natural-language WebMCP flow was successfully rehearsed before public access was enabled.
-- Record the final public demo only in a ChatGPT desktop built-in browser/session that exposes Site Tools and supports live WebMCP discovery.
-- Do not use the preview fallback as a substitute for a real WebMCP call.
-- A runtime error for `webmcp_list_tools` is a session capability blocker. It is not evidence of an ONEPATH defect and should not trigger an app or tool-contract change.
-- Keep the current production state intact until the Site Tools recording session is available.
+- The complete natural-language WebMCP flow passed on the judge-accessible public site on 2026-08-28.
+- The live session discovered all five Site Tools, used `get_current_state`, `propose_initial_path`, and `propose_step_adaptation`, and preserved both person-only acceptance decisions.
+- The public UI showed `Complete your CV → What was your last job?`, followed by `1 of 5`, `20% complete`, and **Undo last change** after the safe synthetic answer “Event Coordinator.”
+- The preview fallback was not used as WebMCP evidence.
+- An earlier `webmcp_list_tools` failure was isolated to a different runtime session and did not require an app or tool-contract change.
+
+Record the final video in the same class of ChatGPT desktop built-in browser/session with live Site Tools.
 
 The four files in `screenshots/` are shot references for the opening, initial proposal, adaptive proposal, and final progress/Undo frame. They support edit planning but do not replace the live recording.
 
